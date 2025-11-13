@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div style="display: flex;">
+        <a href="index.html"> Task 1 </a>
+        <a href="task2.html"> Task 2 </a>
+        <a href="task3.html"> Task 3 </a>
+        <a href="task4.html"> Task 4 </a>
+        <a href="task5.html"> Task 5 </a>
+        <a href="task6.html"> Task 6 </a>
+        <a href="task7.html"> Task 7 </a>
+        <a href="task8.html"> Task 8 </a>
+        <a href="task9.html"> Task 9 </a>
+        <a href="task10.html"> Task10</a>
+    </div>
+    <script>
+        var units = prompt("Enter electricity units:");
+        var bill = 0;
+        if (units <= 100) {
+            bill = units * 5;
+        } else if (units <= 200) {
+            bill = (100 * 5) + (units - 100) * 7;
+        } else if (units <= 500) {
+            bill = (100 * 5) + (100 * 7) + (units - 200) * 10;
+        } else {
+            bill = (100 * 5) + (100 * 7) + (300 * 10) + (units - 500) * 12;
+        }
+
+        console.log("Total Bill = ₨" + bill);
+
+    </script>
+</body>
+
+</html>
